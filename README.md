@@ -41,7 +41,7 @@ Finally, we’ll look ahead to pluginval 2.0 and its new capabilities for valida
 
 
 ### [C++ Online 2026: Lock-free queues in the multiverse of madness](https://cpponline.uk/session/2026/lock-free-queues-in-the-multiverse-of-madness/)
-##### C++ Online 2026 - Mar 2026 - [PDF Slides](https://drowaudio.github.io/presentations/C%2B%2B%20Online%20-%20Lock-free%20queues%20in%20the%20multiverse%20of%20madness/C%2B%2B%20Online%20-%20Lock-free%20queues%20in%20the%20multiverse%20of%20madness.pdf) - [Video - TBC]()
+##### C++ Online 2026 - Mar 2026 - [PDF Slides](https://drowaudio.github.io/presentations/C%2B%2B%20Online%20-%20Lock-free%20queues%20in%20the%20multiverse%20of%20madness/C%2B%2B%20Online%20-%20Lock-free%20queues%20in%20the%20multiverse%20of%20madness.pdf) - [Video](https://youtu.be/eHmjkFdQl00)
 Lock-free queues are the unsung heroes of real-time software systems, quietly enabling ultra-low latency and thread-safe communication across a dizzying variety of scenarios. But just like navigating a multiverse, the world of lock-free queues is filled with many different variants-each with their own quirks, trade-offs, and hardware demands.
 
 In this talk, we’ll embark on a journey through this multiverse, starting with the simplest dimension: the single-producer, single-consumer queue. We’ll uncover why lock-free designs often outshine traditional lock-based approaches in real-time environments, and explore various implementations along with their pros and cons.
