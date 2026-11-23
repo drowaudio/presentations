@@ -5,6 +5,7 @@ This repository holds materials for the various talks and presentations I've giv
 Best viewed on [Github Pages](https://drowaudio.github.io/presentations)
 
 ###### Index:
+  - [ADC 2026: pluginval: How I Accidentally Built an Industry Standard(ish) Tool](#adc-2026-pluginval-how-i-accidentally-built-an-industry-standardish-tool)
   - [C++ Online 2026: Lock-free queues in the multiverse of madness](#c-online-2026-lock-free-queues-in-the-multiverse-of-madness)
   - [ADC 2025: Lock-free queues in the multiverse of madness](#adc-2025-lock-free-queues-in-the-multiverse-of-madness)
   - [C++ On Sea 2025: What can C++ Learn about Thread Safety from other Languages?](#c-on-sea-2025-what-can-c-learn-about-thread-safety-from-other-languages)
@@ -28,8 +29,19 @@ Best viewed on [Github Pages](https://drowaudio.github.io/presentations)
   - [Using Modern C++ with JUCE to Improve Code Clarity](#using-modern-c-with-juce-to-improve-code-clarity)
   - [Using C++11 to Improve Code Clarity- Braced Initialisers](#using-c11-to-improve-code-clarity---braced-initialisers)
 
+### [ADC 2026: pluginval: How I Accidentally Built an Industry Standard(ish) Tool](https://conference.audio.dev/session/2026/pluginval/)
+##### ADC 2026 - Nov 2026 - [PDF Slides](https://drowaudio.github.io/presentations/ADC%202026%20-%20pluginval%20-%20How%20I%20Accidentally%20Built%20an%20Industry%20Standard%28ish%29%20Tool/pluginval%20-%20How%20I%20Accidentally%20Built%20an%20Industry%20Standard%28ish%29%20Tool.pdf) - [Animated Slides](https://drowaudio.github.io/presentations/ADC%202026%20-%20pluginval%20-%20How%20I%20Accidentally%20Built%20an%20Industry%20Standard%28ish%29%20Tool/pluginval%20-%20How%20I%20Accidentally%20Built%20an%20Industry%20Standard%28ish%29%20Tool/index.html) - [Video - TBC]()
+Eight years ago, I wanted a reliable way to catch non-obvious problems in audio plugins before letting users host them. That need became pluginval, a validation tool now used daily by hundreds of developers across the industry.
+
+This talk revisits the original motivation behind pluginval and the problems it set out to solve, then asks a fair question: has it actually met those goals? Where it has, we’ll look at why. Where it hasn’t, we’ll look at what got in the way.
+
+From there, we’ll trace how the project grew from a personal utility into a widely adopted open-source tool, and what that journey reveals about building and sustaining a collaborative project: the benefits, the responsibilities, and the occasional surprises along the way.
+
+Finally, we’ll look ahead to pluginval 2.0 and its new capabilities for validating, testing, and building confidence in plugin development. By the end, we’ll be better placed to answer the question the title raises: is pluginval really a standard, and does that label even matter?
+
+
 ### [C++ Online 2026: Lock-free queues in the multiverse of madness](https://cpponline.uk/session/2026/lock-free-queues-in-the-multiverse-of-madness/)
-##### ADC 2025 - Nov 2025 - [PDF Slides](https://drowaudio.github.io/presentations/C%2B%2B%20Online%20-%20Lock-free%20queues%20in%20the%20multiverse%20of%20madness/C%2B%2B%20Online%20-%20Lock-free%20queues%20in%20the%20multiverse%20of%20madness.pdf) - [Video - TBC]()
+##### C++ Online 2026 - Mar 2026 - [PDF Slides](https://drowaudio.github.io/presentations/C%2B%2B%20Online%20-%20Lock-free%20queues%20in%20the%20multiverse%20of%20madness/C%2B%2B%20Online%20-%20Lock-free%20queues%20in%20the%20multiverse%20of%20madness.pdf) - [Video - TBC]()
 Lock-free queues are the unsung heroes of real-time software systems, quietly enabling ultra-low latency and thread-safe communication across a dizzying variety of scenarios. But just like navigating a multiverse, the world of lock-free queues is filled with many different variants-each with their own quirks, trade-offs, and hardware demands.
 
 In this talk, we’ll embark on a journey through this multiverse, starting with the simplest dimension: the single-producer, single-consumer queue. We’ll uncover why lock-free designs often outshine traditional lock-based approaches in real-time environments, and explore various implementations along with their pros and cons.
